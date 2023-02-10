@@ -1,4 +1,4 @@
-# C programming flow for creating A new file
+# C programming flow for creating a new file
 
 <details>
   <summary>Create a new file, named "testfile.nc".</summary>
